@@ -38,7 +38,7 @@ Packet Data:
 |2-5|A 4-byte float representing the requested positional velocity, in m/s|
 |6-9|A 4-byte float representing the requested angular velocity, in deg/s|
 
-## 0x04 - ArcadeDrive
+### 0x04 - ArcadeDrive
 Pi tells the Rio power to set the motors
 
 Packet Data:
