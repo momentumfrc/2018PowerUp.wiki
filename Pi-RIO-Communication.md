@@ -46,4 +46,11 @@ Packet Data:
 |Position|Description|
 |---|---|
 |2-5|A 4-byte float representing the requested move power|
-|6-9|A 4-byte float representing the requested turn power|
+|6-9|A 4-byte float representing t
+he requested turn power|
+
+# Reference
+- https://wiki.python.org/moin/UdpCommunication
+- https://docs.python.org/2/library/socket.html
+- https://docs.oracle.com/javase/tutorial/networking/datagrams/clientServer.html
+- https://docs.oracle.com/javase/7/docs/api/java/net/DatagramSocket.html
