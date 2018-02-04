@@ -46,8 +46,7 @@ Packet Data:
 |Position|Description|
 |---|---|
 |2-5|A 4-byte float representing the requested move power|
-|6-9|A 4-byte float representing t
-he requested turn power|
+|6-9|A 4-byte float representing the requested turn power|
 
 # Reference
 - https://wiki.python.org/moin/UdpCommunication
