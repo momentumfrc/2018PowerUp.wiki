@@ -1,5 +1,5 @@
 # Format
-UDP Packets, max length of 17 bytes
+UDP Packets, max length of 17 bytes. Numbers are packed Big-Endian style (most significant byte first)
 
 
 |Index|Description|
