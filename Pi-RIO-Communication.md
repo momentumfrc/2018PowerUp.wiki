@@ -12,4 +12,6 @@ TCP Packets, length 1. On port 5801. One byte to specify command.
 |9-16|Z Rate, expressed as an 8-byte double|
 
 ### 5801:
-|
+|Command|Description|
+|---|---|
+|0x01|Reset - Reset accumulated z-axis angle|
